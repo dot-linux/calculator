@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: cutefish-calculator\n"
-"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"Project-Id-Version: dot-calculator\n"
+"Report-Msgid-Bugs-To: https://github.com/dot-linux\n"
 "POT-Creation-Date: 2026-11-06 21:53+0800\n"
 "PO-Revision-Date: 2026-11-29 22:22+0800\n"
 "Last-Translator: \n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/ui/calculatorwindow.cpp cutefish-calculator.desktop
+#: src/ui/calculatorwindow.cpp dot-calculator.desktop
 msgid "Calculator"
 msgstr "Rekenmachine"
 
@@ -55,10 +55,10 @@ msgstr "Minimaliseren"
 msgid "A simple calculator"
 msgstr "Een eenvoudige rekenmachine"
 
-#: cutefish-calculator.desktop
+#: dot-calculator.desktop
 msgid "Perform calculations"
 msgstr "Berekeningen uitvoeren"
 
-#: cutefish-calculator.desktop
+#: dot-calculator.desktop
 msgid "Math;Arithmetic;"
 msgstr "Wiskunde;Rekenen;Rekenmachine;Math;Arithmetic;"
