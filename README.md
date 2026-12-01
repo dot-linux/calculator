@@ -4,8 +4,6 @@ A simple calculator for Dot Desktop, and nothing more: + − × ÷ and
 percentages on a keypad you can also drive from the keyboard, with the last
 calculations above the one you are typing.
 
-<img src="screenshots/calculator.png" alt="Calculator" width="371">
-
 ## Dependencies
 
 Calculator uses dot-toolkit; GoogleTest for the tests.
